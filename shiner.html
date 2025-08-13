@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOYSHINER FASHIONS</title>
+    <link rel="stylesheet" href="shiner.css">
+</head>
+<body>
+  <div class="dress-container">
+    <div class="dress-item">
+        <p>Dress Price ksh 800</p>
+        <img src="dress 1.jpg" alt="A brown dress" width="300" height="400">
+    </div>
+    <div class="dress-item">
+        <p>Dress Price ksh 900</p>
+        <img src="dress 2.jpg" alt="round dress" width="300" height="400">
+    </div>
+    <div class="dress-item">
+        <p>Birthday Dress ksh 1000</p>
+        <img src="dress 3.jpg" alt="birthday dress" width="300" height="400">
+    </div>
+</div>
+
+
+<form action="https://formspree.io/f/xjkozvvg" method="POST">
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="email">Email Address:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel" id="phone" name="phone" required><br><br>
+
+    <label for="dress">Select Dress:</label><br>
+    <select id="dress" name="dress" required>
+        <option value="">--Choose a Dress--</option>
+        <option value="brown">Brown Dress - Ksh 800</option>
+        <option value="round">Round Dress - Ksh 900</option>
+        <option value="birthday">Birthday Dress - Ksh 1000</option>
+    </select><br><br>
+
+    <label for="quantity">Quantity:</label><br>
+    <input type="number" id="quantity" name="quantity" min="1" required><br><br>
+
+    <label for="message">Additional Notes:</label><br>
+    <textarea id="message" name="message" rows="4" cols="40" placeholder="Any special requests?"></textarea><br><br>
+
+    <!-- Optional hidden fields -->
+    <input type="hidden" name="_subject" value="New Dress Order from Joyshiner Fashions">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_redirect" value="https://yourwebsite.com/thank-you.html">
+
+    <button type="submit">Place Order</button>
+</form>
+
+
+    
+</body>
+</html>
